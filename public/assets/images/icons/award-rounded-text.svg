@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .label { font: 700 16px 'Arial', sans-serif; letter-spacing: 6px; fill: #ffffff; }
+    </style>
+  </defs>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.15" />
+  <text class="label">
+    <textPath href="#path" startOffset="50%" text-anchor="middle">AWARD WINNING TEAM</textPath>
+  </text>
+  <path id="path" d="M100,8 a92,92 0 1 1 -0.01,0" fill="none" />
+</svg>

@@ -1,0 +1,112 @@
+<?php
+
+return [
+    'plans' => [
+        [
+            'slug' => 'bronze-package',
+            'name' => 'BRONZE PACKAGE',
+            'summary' => 'Affordable web design tailored for startups and small businesses.',
+            'price' => [
+                'currency' => 'KES',
+                'amount' => '35,000',
+                'period' => null,
+                'is_quote' => false,
+            ],
+            'badge' => null,
+            'features' => [
+                'title' => 'Features',
+                'description' => 'Includes:',
+                'list_class' => 'list-items h10-pricing-list',
+                'items' => [
+                    '10-page responsive website design',
+                    'Advanced SEO optimization for better Google ranking',
+                    'Custom contact forms',
+                    'Mobile-first design for all devices',
+                    '4 rounds of revisions',
+                    '2 months of free maintenance',
+                    'Advanced analytics & performance reports',
+                    'Basic e-commerce functionality',
+                    'Easy-to-manage CMS',
+                    'Website speed & performance optimization',
+                    'Free 1-Year Domain & Hosting',
+                ],
+            ],
+            'cta' => [
+                'label' => 'Choose Plan',
+                'route' => 'contact.show',
+            ],
+        ],
+        [
+            'slug' => 'silver-package',
+            'name' => 'SILVER PACKAGE',
+            'summary' => 'Professional website design crafted for growing businesses ready to scale.',
+            'price' => [
+                'currency' => 'KES',
+                'amount' => '65,000',
+                'period' => null,
+                'is_quote' => false,
+            ],
+            'badge' => [
+                'icon' => 'tji-star-2',
+                'text' => 'Most Popular',
+            ],
+            'features' => [
+                'title' => 'Features',
+                'description' => 'Includes everything in Bronze, plus:',
+                'list_class' => 'list-items',
+                'items' => [
+                    'Priority customer support',
+                    'Unlimited web pages',
+                    'Premium SEO optimization for higher traffic',
+                    'Advanced form builder',
+                    'Unlimited revisions',
+                    '3 months of free maintenance',
+                    'Comprehensive analytics dashboard',
+                    'Full social media integration',
+                    'Advanced e-commerce capabilities',
+                    'Custom CMS development',
+                    'Speed optimization',
+                    'Enhanced website security',
+                    'Custom functionality development',
+                    'Mobile-first user experience',
+                    'Free 1-Year Domain & Hosting',
+                ],
+            ],
+            'cta' => [
+                'label' => 'Choose Plan',
+                'route' => 'contact.show',
+            ],
+            'is_featured' => true,
+        ],
+        [
+            'slug' => 'gold-package',
+            'name' => 'GOLD PACKAGE',
+            'summary' => 'Custom software and enterprise-grade solutions for large organizations.',
+            'price' => [
+                'currency' => null,
+                'amount' => null,
+                'period' => null,
+                'is_quote' => true,
+                'label' => 'Request Quote',
+            ],
+            'badge' => null,
+            'features' => [
+                'title' => 'Features',
+                'description' => 'Includes everything in Silver, plus:',
+                'list_class' => 'list-items',
+                'items' => [
+                    'Dedicated account manager',
+                    'Custom software & enterprise-level development',
+                    'Tailored strategy and consultation sessions',
+                    'Quarterly performance and system audits',
+                    'Priority VIP support',
+                    '24/7 emergency assistance',
+                ],
+            ],
+            'cta' => [
+                'label' => 'Request Quote',
+                'route' => 'contact.show',
+            ],
+        ],
+    ],
+];
